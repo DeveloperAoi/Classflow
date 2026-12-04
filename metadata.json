@@ -1,0 +1,6 @@
+{
+  "name": "ClassFlow",
+  "description": "先生の授業を、もっとスマートに。授業支援ツール・クラス管理・出席・時間割・課題・テスト・教材・AI支援を統合したオールインワン教育プラットフォーム。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
